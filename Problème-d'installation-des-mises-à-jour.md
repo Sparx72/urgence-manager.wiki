@@ -5,7 +5,7 @@
 
 **Problème** : Aucune mise à jour n'est détectée malgré une publication officielle de l'équipe d'Alerte d'Urgence
 
-**Solution** : Il arrive parfois que la mise à jour ne soit pas détectée, désinstallez le jeu via l'outil _désinstallation de programme Windows_ du _panneau de configuration_ et réinstallez-le.
+**Solution** : Il arrive parfois que la mise à jour ne soit pas détectée, re-téléchargez simplement le jeu depuis notre site internet. Normalement il n'est pas nécessaire de désinstaller le jeu, mais si besoin cela peut être fait via l'outil _désinstallation de programme Windows_ du _panneau de configuration_ et réinstallez-le.
 
 
 ***
