@@ -1,0 +1,19 @@
+Ça faisait un moment hein ?
+
+Vous savez, quand j’ai commencé à développer il y a 6 mois SAMU Centre 15, je n’avais aucune intention de partager le jeu. C’était simplement un moyen de mettre à contribution mes petites connaissances en VB.net pour gérer quelques interventions SAMU sur le modèle de quelques jeux commerciaux de l’époque, limités mais assez addictifs.
+Depuis la mise en place en début de l’été de quelques versions de développements, vous avez été tout même intéressé par ce petit bout de projet alors qu’il n’atteignait même pas la cheville des jeu existants. Et alors ? C’est que j’ai ainsi pu constater qu’il y avait une réelle communauté autours des jeux de l’urgence prêt à découvrir de nouveaux projets. Et c’est au fur et à mesure de vos demandes que le but initial du projet a évolué. Passant premièrement de SAMU Centre 15 à Alerte d’Urgence en incluant la possibilité de jouer le rôle d’un opérateur des trois services de secours français : Sapeurs-Pompiers, Force de l’ordre et SAMU ainsi qu’en permettant de créer sa propre cartographie des centres et véhicules. C’est ajouté ensuite l’idée de converser directement avec l’appelant via synthèse et reconnaissance vocale. C’est ainsi que nous avons commencé à avoir notre propre originalité.
+
+**Et ensuite ?**
+
+Il n’y aurait aucune utilité à préciser qu’il n’y a toujours pas de versions publiques malgré quelques allusions cet été à une sortie en août… Cependant le développement ne s’est pas arrêté loin de là. En parallèle des milliers de ligne de codes qui s’ajoutaient petit à petit au projet nous avons encore changé de cap, et c’est là que nous avons arrêté de naviguer à vue. 
+
+**Le joueur, c’est vous**
+
+Vous en doutiez ? Parce que les jeux existants vous projetant dans la peau d’un opérateur dans les secours sont commerciaux, et c’est la rentabilité la guideline de leurs jeux. Passionnés, nôtre intérêt à nous c’est de partager à vous, aussi nombreux et différents que vous êtes. Et c’est pour cela que nous avons annulé une sortie en août et commencé quelques tests malgré mes connaissances limités en développement. Plutôt que d’atteindre des centaines d’heure de jeu pour utiliser un véhicule qui n’a même pas d’interventions attribués, nous avons préférez l’idée que vous puissiez créer vos propres appels, vos propres véhicules et vos propres centres et services ou encore en télécharger autant que vous le souhaitez de toute la communauté de passionné. Quel défi.
+C’est sur cette idée que désormais notre projet, prenant le nom définitif d’Urgence Manager (UM) à pris plus de retard que prévu dans sa conception. A force de documentation nous sommes enfin parvenus à développer notre propre système permettant de prendre en charge du contenu téléchargé externe au jeu.
+
+**Et maintenant ?**
+
+Nous y sommes. Nous avons enfin un vrai objectif, créer une plateforme ou chacun pourra y contribuer, ayant pour vocation une simulation d’opérateur des Sapeurs-Pompiers, des forces de l’ordre et du SAMU. Nos premières valeurs, gratuité et réalisme ont bien sûr été conservés. Nous développons désormais notre propre moteur de traitement, UT Engine, capable de gérer tout ce contenu, et sans aucune limite. Et rien que pour la version alpha nous vous préparons du lourd. Les échanges en reconnaissance vocale que vous pourrez vous-même créer s’étendent aux secours sur le terrain (CODIS vers COS pour les connaisseurs par exemple) et le nombre d’évènement pour une intervention devient illimité, vous permettant d’office de créer de complexes scénarios allant du malaise au feu de forêt ou catastrophe naturelle. Et le reste ? Très probablement des choses que vous créeriez et que nous n’aurions même pas pensé.
+
+Et pas d’inquiétude. L’alpha d’Urgence Manager, c’est pour bientôt. Nous vous communiquerons plus d’information par la suite, restez à l’écoute.
